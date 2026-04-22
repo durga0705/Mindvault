@@ -1,0 +1,27 @@
+# Machine Learning Concepts I Am Learning
+
+Supervised Learning:
+- The model learns from labeled data
+- Examples: predicting marks, classifying spam emails
+- Algorithms I know: Linear Regression, Decision Trees, Random Forest
+
+Unsupervised Learning:
+- No labels, model finds patterns on its own
+- Examples: customer segmentation, anomaly detection
+- Algorithms: K-Means Clustering, PCA
+
+Neural Networks basics:
+- Input layer, hidden layers, output layer
+- Activation functions: ReLU, Sigmoid, Softmax
+- Loss function measures how wrong the model is
+- Backpropagation updates weights to reduce loss
+
+Things I am still confused about:
+- How transformers actually work internally
+- When to use which algorithm
+- How to tune hyperparameters properly
+
+Resources I use:
+- Andrew Ng ML course
+- Practical notes from class
+- YouTube when I am stuck

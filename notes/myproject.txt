@@ -1,0 +1,30 @@
+# Mini Project II - Multi Agent System
+
+Project idea: Multi agent system where agents collaborate to answer complex questions
+
+Why I chose this:
+- Directly related to my career goal in AI
+- Builds on what I learned in Generative AI class
+- Can add it to my resume and GitHub
+
+How multi agent systems work:
+- Orchestrator agent: manages other agents and decides who does what
+- Research agent: searches and gathers information
+- Summarizer agent: condenses information into clear answers
+- Critic agent: checks the answer for errors
+
+Tech stack I am planning to use:
+- Python
+- LangChain or CrewAI for agent framework
+- Ollama for local LLM
+- ChromaDB for memory
+
+Current status:
+- Still in planning phase
+- Need to finalize which framework to use
+- Need to build a simple proof of concept first
+
+Things to figure out:
+- How agents pass information to each other
+- How to handle when an agent fails or gives wrong answer
+- How to make it run without expensive API costs

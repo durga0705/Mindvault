@@ -1,0 +1,22 @@
+# Me and My AI & DS Journey
+
+I am a 3rd year AI & DS student at EGS Pillay Engineering College.
+Currently in 6th semester. Trying to build a career in AI and Data Science.
+
+My subjects this semester:
+- Computer Networks (CN)
+- Computer Architecture (CA)
+- Data Security (DS)
+- Natural Language Processing (NLP)
+- Cloud Laboratory
+- Mini Project II (Multi Agent System)
+
+Honest truth: I don't study everything perfectly but I am trying to stay consistent.
+My real goal is to get a job or internship in AI/ML after graduation.
+
+Things I want to get better at:
+- Understanding LLMs deeply (not just using them)
+- Building real projects that I can show in interviews
+- Getting comfortable with Python for ML
+- Understanding how multi agent systems work
+

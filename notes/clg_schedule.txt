@@ -1,0 +1,29 @@
+# My College Schedule and Survival Notes
+
+Timetable highlights:
+- Morning classes start at 9:15 AM
+- Data Security  almost every day
+- NLP 
+- Cloud Lab and Mini Project in afternoons
+- Last period ends at 4:00 PM
+
+Honest study situation:
+- I study better in the weekends
+- After college I am usually tired
+- I try to review class notes the same evening
+- Weekends are  also for project work and catching up
+
+Subjects I actually enjoy:
+- NLP - interesting and useful for AI jobs
+- Mini Project - building real stuff feels good
+
+Subjects I find tough:
+- Computer Networks - lots of theory to memorize
+- Data Security - needs more attention
+- Computer Architecture - abstract concepts
+
+Career plan:
+- Target: AI/ML engineer or Data Scientist role
+- Build 2 to 3 solid projects before graduation
+- Learn to use LangChain, HuggingFace, and PyTorch properly
+- Start applying for internships next semester
